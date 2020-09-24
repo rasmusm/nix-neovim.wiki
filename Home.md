@@ -1,6 +1,5 @@
 Usage:
-
-`
+{{{ nix
 { }:
 
 let
@@ -54,4 +53,4 @@ in
   inherit myHaskellPackages;
   "ananlang" = myHaskellPackages."ananlang";
 }
-`
+}}}
